@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: cross-market-analysis
+    runtime: docker
+    plan: free
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: COINGECKO_API_KEY
+        sync: false
